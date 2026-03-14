@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.pytest_cache/
+.hypothesis/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data files (keep outputs/generated but ignore raw data)
+real\ data/
+data/
+*.nii
+*.nii.gz
+*.dcm
+*.mha
+
+# Large checkpoint files (optional - can be stored separately)
+# models/*.pt
+# latents/*.npy
+
+# Temporary
+temp/
+tmp/
+*.tmp
+nohup.out
+
+# OS
+.DS_Store
+Thumbs.db

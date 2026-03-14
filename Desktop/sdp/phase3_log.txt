@@ -1,0 +1,32 @@
+============================================================
+PHASE 3 — Cross-Attention Conditioned Diffusion
+  Device        : mps
+  Batch size    : 2 × 4 accum = 8 effective
+  Learning rate : 0.0002
+  Epochs        : 100
+  Diffusion T   : 1000
+  CFG dropout   : 0.1
+============================================================
+
+  Computing latent normalisation stats...
+  Saved to /Users/dhanushg/Desktop/sdp/latents/latent_stats.json
+  Per-channel mean: [-1.2260153  -1.608901   -1.5881656  -0.08479429]
+  Per-channel std : [2.1628158  2.5930119  2.5658982  0.96244806]
+
+  Dataset: 311 latent samples
+  Latent shape: torch.Size([4, 4, 16, 16])
+  UNet parameters: 71.7M
+  Conditioning dim: 30
+
+  Training epochs 1 → 100 (100 epochs)...
+
+  Epoch   1/100:   0%|          | 0/155 [00:00<?, ?it/s]                                                        Traceback (most recent call last):
+  File "/Users/dhanushg/Desktop/sdp/run_phase3_phase4.py", line 570, in <module>
+    train_phase3(
+  File "/Users/dhanushg/Desktop/sdp/run_phase3_phase4.py", line 240, in train_phase3
+    noisy = scheduler.add_noise(latent, noise, t)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dhanushg/Desktop/sdp/pipeline.py", line 840, in add_noise
+    sqrt_alpha = self.sqrt_alphas_cumprod[t].to(x0.device)
+                 ~~~~~~~~~~~~~~~~~~~~~~~~^^^
+RuntimeError: indices should be either on cpu or on the same device as the indexed tensor (cpu)

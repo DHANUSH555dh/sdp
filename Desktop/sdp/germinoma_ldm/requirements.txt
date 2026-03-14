@@ -1,0 +1,15 @@
+torch
+torchvision
+numpy
+pillow
+matplotlib
+tqdm
+opencv-python
+monai
+SimpleITK
+pyradiomics
+pandas
+scipy
+nibabel
+lpips
+torchmetrics
